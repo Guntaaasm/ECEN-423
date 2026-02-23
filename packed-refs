@@ -1,0 +1,5 @@
+# pack-refs with: peeled fully-peeled sorted 
+b65aa0cbf9923475ea69279e867ba595e9fb15d4 refs/heads/future
+c5e6e8abfa7959bd0017124512793e36a51ae2eb refs/heads/main
+683862c31b6e738cc0c4bf7b59081a852b4dbcbe refs/heads/vga
+1a25cc2622e7cb8f7c864e88a93cfc9ad58c59f8 refs/tags/winter_2022
